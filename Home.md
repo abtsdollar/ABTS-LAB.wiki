@@ -29,20 +29,6 @@ ABTS 위키 페이지에 오신 것을 환영합니다!
    )
 
 
-## Resources for dApp Developer
-- [symverse-php](https://github.com/symverse-lab/symverse-php)
-- [symjs](https://github.com/symverse-lab/symjs)
-- [SCT20(Token) Sample Project](https://github.com/symverse-lab/sct20SampleProject)
-- [SCT21(Token with lock) Sample Project](https://github.com/symverse-lab/sct21SampleProject)
-- [Vote C Library and Example (SCT50/51)](https://github.com/symverse-lab/symvote)
-- [SymWallet Android SDK Guide](https://github.com/symverse-lab/Document/wiki/SymWallet_Android_SDK)
-   (
-      [kor](https://github.com/symverse-lab/Document/wiki/SymWallet_Android_SDK-KOR)
-   )
-- [SymWallet Android SDK](https://github.com/symverse-lab/WalletSDK-Android) 
-- [symgw](https://github.com/symverse-lab/symgw)
-- [sym-netstats](https://github.com/symverse-lab/sym-netstats)
-
 
 ## Gsym (Blockchain-Node)
    Gsym was developed based on the [go-ethereum](https://github.com/ethereum/go-ethereum) source code. 

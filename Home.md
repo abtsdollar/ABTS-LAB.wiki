@@ -2,30 +2,30 @@ ABTS 위키 페이지에 오신 것을 환영합니다!
 
 
 ## Infrastructure Design Document
-- [EFDN & PoN (Network & Mechanism)](https://github.com/symverse-lab/Document/wiki/EFDN)
+- [EFDN & PoN (Network & Mechanism)](https://github.com/abtsdollar/Document/wiki/EFDN)
    (
-      [kor](https://github.com/symverse-lab/Document/wiki/EFDN-KOR)
+      [kor](https://github.com/abtsdollar/Document/wiki/EFDN-KOR)
    )
-- [SymID (DID)](https://github.com/symverse-lab/Document/wiki/SymID)
+- [SymID (DID)](https://github.com/abtsdollar/Document/wiki/SymID)
    (
-      [kor](https://github.com/symverse-lab/Document/wiki/SymID-KOR) 
+      [kor](https://github.com/abtsdollar/Document/wiki/SymID-KOR) 
    )
-- [SymSensus & BMT (Consensus & Organization of nodes)](https://github.com/symverse-lab/Document/wiki/SymSensus) 
+- [SymSensus & BMT (Consensus & Organization of nodes)](https://github.com/abtsdollar/Document/wiki/SymSensus) 
    (
-      [kor](https://github.com/symverse-lab/Document/wiki/SymSensus-KOR) 
+      [kor](https://github.com/abtsdollar/Document/wiki/SymSensus-KOR) 
    )
-- [Multichain](https://github.com/symverse-lab/Document/wiki/Multichain)
+- [Multichain](https://github.com/abtsdollar/Document/wiki/Multichain)
    (
-      [kor](https://github.com/symverse-lab/Document/wiki/Multichain-KOR)
+      [kor](https://github.com/abtsdollar/Document/wiki/Multichain-KOR)
    )
-- [Transaction](https://github.com/symverse-lab/Document/wiki/Transaction)
-- [SCT (SymVerse Contract Template)](https://github.com/symverse-lab/Document/wiki/SCT) 
+- [Transaction](https://github.com/abtsdollar/Document/wiki/Transaction)
+- [SCT (SymVerse Contract Template)](https://github.com/abtsdollar/Document/wiki/SCT) 
    (
-      [kor](https://github.com/symverse-lab/Document/wiki/SCT-KOR)
+      [kor](https://github.com/abtsdollar/Document/wiki/SCT-KOR)
    )
 - SymReward (Refund of gas & New Coin Distribution)
    (
-      [kor](https://github.com/symverse-lab/Document/wiki/SymReward)
+      [kor](https://github.com/abtsdollar/Document/wiki/SymReward)
    )
 
 
@@ -34,17 +34,17 @@ ABTS 위키 페이지에 오신 것을 환영합니다!
    Gsym was developed based on the [go-ethereum](https://github.com/ethereum/go-ethereum) source code. 
    The internal implementation is very different from the Ethereum, but API is almost similar to the Ethereum.
    
-   You can download gsym [here](https://github.com/symverse-lab/Document/tree/master/bin). 
+   You can download gsym [here](https://github.com/abtsdollar/Document/tree/master/bin). 
 
-- [Quick Guide](https://github.com/symverse-lab/Document/wiki/QuickGuide)
-- [GettingStart](https://github.com/symverse-lab/Document/wiki/GettingStart)
-- [SCT Guide](https://github.com/symverse-lab/Document/wiki/SCT-Guide)
-- [Bootnode API](https://github.com/symverse-lab/Document/wiki/Bootnode-API)
-- [Command Line Options](https://github.com/symverse-lab/Document/wiki/Command-Line-Options)
-- [JavaScript Console](https://github.com/symverse-lab/Document/wiki/JavaScriptConsole)
-- [Management API](https://github.com/symverse-lab/Document/wiki/Management-API)
-   - [RLP Encoding / Decoding APIs](https://github.com/symverse-lab/Document/wiki/RLP-APIs)
+- [Quick Guide](https://github.com/abtsdollar/Document/wiki/QuickGuide)
+- [GettingStart](https://github.com/abtsdollar/Document/wiki/GettingStart)
+- [SCT Guide](https://github.com/abtsdollar/Document/wiki/SCT-Guide)
+- [Bootnode API](https://github.com/abtsdollar/Document/wiki/Bootnode-API)
+- [Command Line Options](https://github.com/abtsdollar/Document/wiki/Command-Line-Options)
+- [JavaScript Console](https://github.com/abtsdollar/Document/wiki/JavaScriptConsole)
+- [Management API](https://github.com/abtsdollar/Document/wiki/Management-API)
+   - [RLP Encoding / Decoding APIs](https://github.com/abtsdollar/Document/wiki/RLP-APIs)
 - Application API
-    - [JSON RPC API](https://github.com/symverse-lab/Document/wiki/JSON-RPC-API)
-    - [JSON RPC SCT API](https://github.com/symverse-lab/Document/wiki/JSON-RPC-SCT-API)
-    - [JSON RPC SCT ErrorCodes](https://github.com/symverse-lab/Document/wiki/JSON-RPC-SCT-ErrorCodes)
+    - [JSON RPC API](https://github.com/abtsdollar/Document/wiki/JSON-RPC-API)
+    - [JSON RPC SCT API](https://github.com/abtsdollar/Document/wiki/JSON-RPC-SCT-API)
+    - [JSON RPC SCT ErrorCodes](https://github.com/abtsdollar/Document/wiki/JSON-RPC-SCT-ErrorCodes)

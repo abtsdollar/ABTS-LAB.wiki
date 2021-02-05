@@ -29,7 +29,7 @@ GET /api/v1/sct/contract --특정 SCT 조회
 
 GET /api/v1/sct/balance --특정 symid 의 토큰 잔액 조회
 
-POST /api/v1/sct20/create --싞규 SCT20 생성
+POST /api/v1/sct20/create --신규 SCT20 생성
 
 POST /api/v1/sct20/run/{method} --SCT20 method 실행
 

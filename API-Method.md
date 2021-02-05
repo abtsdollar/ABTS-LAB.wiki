@@ -25,6 +25,7 @@ Content-Type = application/json
 
 예) "sct_addr": "TEST2" 혹은 "sct_addr": " 0xa72ff7afe13a1f7c1832"
 
-· 계정을 입력하는 필드들은 symid, nick, eth_addr 중 하나를 입력 가능하다. (symid, sender, recipient, possessor, address 등 계정을 의미하는 필드들에 사용가능)
+· 계정을 입력하는 필드들은 symid, nick, eth_addr 중 하나를 입력 가능하다.
+(symid, sender, recipient, possessor, address 등 계정을 의미하는 필드들에 사용가능)
 
 예) " sender": "id1" 혹은 "sender": " 0x0003c812f0e7c6a60002"

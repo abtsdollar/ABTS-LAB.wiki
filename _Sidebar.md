@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/abtsdollar/Document/wiki)
 - [ABTS Introduction](https://abtsdollar.com/)
-- [Summary](https://github.com/abtsdollar/Document/wiki/FAQs)
+- [Summary](https://github.com/abtsdollar/ABTS-LAB/wiki/Summary)
 - [FAQs](https://github.com/abtsdollar/Document/wiki/FAQs)
 
 # ABTS API

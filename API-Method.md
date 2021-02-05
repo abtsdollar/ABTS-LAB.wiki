@@ -30,3 +30,14 @@ Content-Type = application/json
 (symid, sender, recipient, possessor, address 등 계정을 의미하는 필드들에 사용가능)
 
 예) " sender": "id1" 혹은 "sender": " 0x0003c812f0e7c6a60002"
+
+
+#### Example
+
+```javascript
+$ curl http://localhost:8601/api/v1/wallets/create_safe_welcome \
+-X POST \
+-H "Content-Type: application/json" \
+    -d '{"nick":"new@test.com","sender": "rich_symid","amount": "1"}'
+
+```

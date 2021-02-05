@@ -7,7 +7,7 @@
 
 # ABTS API
 - [List](https://github.com/abtsdollar/ABTS-LAB/wiki/API-List)
-- [Method](https://github.com/abtsdollar/Document/wiki/SymID)
+- [Method](https://github.com/abtsdollar/ABTS-LAB/wiki/API-Method)
 - [BASIC API](https://github.com/abtsdollar/Document/wiki/SymSensus)
 - [GET/PING](https://github.com/abtsdollar/Document/wiki/Multichain)
 - [TRANSFER](https://github.com/abtsdollar/Document/wiki/Transaction)

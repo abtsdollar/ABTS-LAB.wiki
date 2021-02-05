@@ -13,10 +13,17 @@ Ethereum 계정으로 송금을 하고 출금용 Master 계정에서 사용자 �
 ### SCT 용어 정리
 
 · Coin: SYM coin 이 유일 하며 gas fee 로 사용된다.
+
 · Token: SCT20, SCT21 로 생성된 토큰
+
 · Creator: SCT 계약의 생성자 계정(Master Owner)
+
 · Owner: SCT 계약의 소유자 계정
+
 · Possessor: 토큰의 실 소유자
+
 · Sender: 토큰을 전송하는 계정
+
 · Recipient: 토큰을 수싞하는 계정
+
 · Spender: 토큰 소유자로부터 일부 토큰의 송금 권한을 위임 받은 계정

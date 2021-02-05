@@ -6,7 +6,7 @@
 - [FAQs](https://github.com/abtsdollar/Document/wiki/FAQs)
 
 # ABTS API
-- [List](https://github.com/abtsdollar/Document/wiki/EFDN)
+- [List](https://github.com/abtsdollar/ABTS-LAB/wiki/API-List)
 - [Method](https://github.com/abtsdollar/Document/wiki/SymID)
 - [BASIC API](https://github.com/abtsdollar/Document/wiki/SymSensus)
 - [GET/PING](https://github.com/abtsdollar/Document/wiki/Multichain)

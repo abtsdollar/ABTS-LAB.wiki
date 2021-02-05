@@ -9,9 +9,9 @@
 - [Method](https://github.com/abtsdollar/Document/wiki/SymID)
 - [BASIC API](https://github.com/abtsdollar/Document/wiki/SymSensus)
 - [GET/PING](https://github.com/abtsdollar/Document/wiki/Multichain)
-- [GET/API/V1/WALLETS](https://github.com/abtsdollar/Document/wiki/Transaction)
-- [POST/API/V1/WALLETS/CREATE](https://github.com/abtsdollar/Document/wiki/SCT)
-- [POST/API/V1/WALLETS/CREATE_SAFE](https://github.com/abtsdollar/Document/wiki/SymReward)
+- [TRANSFER](https://github.com/abtsdollar/Document/wiki/Transaction)
+- [ACCOUNT API](https://github.com/abtsdollar/Document/wiki/SCT)
+- [RCODE](https://github.com/abtsdollar/Document/wiki/SymReward)
 
 
 # ABTS

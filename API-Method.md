@@ -13,5 +13,7 @@ Content-Type = application/json
 
 | 항목 | 설 명                                          |
 | :----: | ---------------------------------------------------------- |
-|   rcode   | `bootnode.GetNodes() ([]NodesData, error)`                 |
-|   message   | {"jsonrpc":"2.0" , "method": "bootnode_getNodes", "id": 1} |
+|   rcode   | Application 내에서 정의된 code , 상세 내용은 별도로 정의                 |
+|   message   | 단순 메세지 (ex. OK, RPC_ERROR ... ) |
+|   result   | 요청에 대한 결과값 |
+|   errors   | 에러가 발생한 경우 에러내용을 표시 |
